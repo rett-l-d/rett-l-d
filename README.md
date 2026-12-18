@@ -1,6 +1,6 @@
  <h1 align="center">  👋 Hi there this is Lucas</h1>
 
-<h3 align="center">Electrical Engineer</h3>
+<h3 align="center">Electrical Engineer | Project Engineer</h3>
 
 - 🔭 I’m an Electrical Engineer
 
