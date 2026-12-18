@@ -2,11 +2,11 @@
 
 <h3 align="center">Electrical Engineer</h3>
 
-- 🔭 I’m an Engineer | Software Dev.
+- 🔭 I’m an Electrical Engineer
 
-- ⚙️ I have knowledge in C#, ASP.NET, C/C++, Python, Javascript, TypeScript, SQL, BASH, Web plus Azure webapps hosting, Virtualization, and GIT.
+- ⚙️ I have knowledge in C#, ASP.NET, C, Python, SQL, BASH, Azure, WebApps,  Linux for Embedded devices IIOT
 
-- 👩‍💻 I have an interest in open source software and development, automation and RT Embedded Linux Systems, Linux Systems Programming(kernel/driver development), IoT,  and control/mechatronic systems.
+- 👩‍💻 I have an interest in open source software and development, automation and RT Embedded Linux Systems, Linux Systems Programming(kernel/driver development), IIoT,  and controls/robotics/mechatronic systems.
 
 
 <h3 align="left">Languages and Tools:</h3>
